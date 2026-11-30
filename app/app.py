@@ -14,7 +14,7 @@ from src.model import BODY_PART_GROUP, FEATURES  # noqa: E402
 from src.stats import fit_severity_logit  # noqa: E402
 from geo import STATE_CENTROIDS  # noqa: E402
 
-st.set_page_config(page_title="Surfing Accidents & Ocean Safety Dashboard", layout="wide", page_icon="🏄")
+st.set_page_config(page_title="Surfing Accidents & Ocean Safety Dashboard", layout="wide")
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data" / "processed"
 
@@ -51,7 +51,7 @@ neiss = load_neiss()
 sharks = load_sharks()
 pipeline, metrics_raw = load_model()
 
-st.title("🏄 Surfing Accidents & Ocean Safety Dashboard")
+st.title("Surfing Accidents & Ocean Safety Dashboard")
 st.caption(
     "Scope: USA only. (1) NEISS (US emergency-room surveillance, surfing injuries 2010-2025, "
     f"{len(neiss):,} cases) (2) Global Shark Attack File (US only, surf-related "

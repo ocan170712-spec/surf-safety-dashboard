@@ -4,7 +4,7 @@ A data analysis project that aggregates and analyzes US surfing accident data to
 
 ## Live site
 
-[https://surf-safety-dashboard.onrender.com](https://surf-safety-dashboard.onrender.com) (hosted on Render's free tier — the instance sleeps after inactivity, so the first load can take 20-30 seconds)
+[https://surf-safety-dashboard.streamlit.app](https://surf-safety-dashboard.streamlit.app) (hosted on Streamlit Community Cloud — the app sleeps after a period of inactivity; if you see a wake-up button, click it and wait for it to restart)
 
 ## Data sources
 
